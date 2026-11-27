@@ -22,3 +22,5 @@ el programa valida que el nombre no esté vacío, que se haya elegido la tanda y
 
 <img width="1600" height="763" alt="WhatsApp Image 2026-11-26 at 22 47 55 (3)" src="https://github.com/user-attachments/assets/6930a3fe-4eea-4558-8056-964fa1cb7306" /> 
 
+ <img width="1130" height="643" alt="WhatsApp Image 2026-11-26 at 22 57 01" src="https://github.com/user-attachments/assets/ac22e2d4-e476-427f-81c3-f74a54c68178" />
+
