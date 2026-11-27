@@ -17,7 +17,8 @@ el programa valida que el nombre no esté vacío, que se haya elegido la tanda y
 # Trabajo Realizado en Visual Estudio en c#
 
 <img width="1379" height="688" alt="WhatsApp Image 2026-11-26 at 22 47 55" src="https://github.com/user-attachments/assets/382dfb57-38c2-4379-bd91-91663ff07d88" />
+
 <img width="1337" height="639" alt="WhatsApp Image 2026-11-26 at 22 47 55 (1)" src="https://github.com/user-attachments/assets/c8d0fa72-823f-49cd-8264-2ae9d3a981f6" /> 
-<img width="1409" height="641" alt="WhatsApp Image 2026-11-26 at 22 47 55 (2)" src="https://github.com/user-attachments/assets/a77bc6d5-8a41-4220-abd4-62d652e243a1" />
+
 <img width="1600" height="763" alt="WhatsApp Image 2026-11-26 at 22 47 55 (3)" src="https://github.com/user-attachments/assets/6930a3fe-4eea-4558-8056-964fa1cb7306" /> 
 
